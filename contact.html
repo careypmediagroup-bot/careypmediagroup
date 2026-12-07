@@ -80,6 +80,7 @@
           <span class="field-group-label">What are you looking for? <span class="req">*</span> <span style="font-weight:500;color:var(--muted);">(Select all that apply)</span></span>
           <div class="pill-checks" id="servicesGroup">
             <label class="pill-check"><input type="checkbox" name="services" value="Custom Digital Character / Virtual Brand Ambassador" data-key="custom_character"><span>Custom Digital Character</span></label>
+            <label class="pill-check"><input type="checkbox" name="services" value="Custom 3D Brand Mascot & Talking Spokescharacter" data-key="brand_mascot"><span>Custom 3D Brand Mascot</span></label>
             <label class="pill-check"><input type="checkbox" name="services" value="Digital Product Ads & Paid Social Creative" data-key="digital_ads"><span>Digital Product Ads</span></label>
             <label class="pill-check"><input type="checkbox" name="services" value="UGC & Short-Form Video Reels (9:16 / 16:9)" data-key="video_reels"><span>Video Reels &amp; UGC</span></label>
             <label class="pill-check"><input type="checkbox" name="services" value="Book Virtual Talent (Elena Cross)" data-key="elena_cross"><span>Book Elena Cross</span></label>
@@ -95,6 +96,7 @@
           <select id="inqCharType" name="character_type">
             <option value="">Select an option (optional)</option>
             <option value="Build a brand-new exclusive custom digital character for my business">Build a brand-new exclusive digital character for my business</option>
+            <option value="Build a custom 3D animated brand mascot &amp; talking spokescharacter (Gecko Realty style)">Build a custom 3D animated brand mascot (like Gordon the Gecko)</option>
             <option value="Book existing virtual talent (Elena Cross) for a product campaign">Book existing virtual talent (Elena Cross) for a product campaign</option>
             <option value="Integrate my real products into digital photo &amp; video ads">Integrate my real products into digital photo &amp; video ads</option>
             <option value="Retouching, color grading, or reels for real photography/footage">Retouching, color grading, or reels for real shoot footage</option>
@@ -186,8 +188,9 @@
         if (match) match.checked = true;
         const charSel = document.getElementById('inqCharType');
         if (svc === 'custom_character' && charSel) charSel.selectedIndex = 1;
-        if (svc === 'elena_cross' && charSel) charSel.selectedIndex = 2;
-        if (svc === 'digital_ads' && charSel) charSel.selectedIndex = 3;
+        if (svc === 'brand_mascot' && charSel) charSel.selectedIndex = 2;
+        if (svc === 'elena_cross' && charSel) charSel.selectedIndex = 3;
+        if (svc === 'digital_ads' && charSel) charSel.selectedIndex = 4;
       }
     });
 

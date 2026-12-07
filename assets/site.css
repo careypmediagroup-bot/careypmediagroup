@@ -537,8 +537,8 @@ footer.site-footer a:hover { color: var(--cyan); }
 /* Flagship Business Digital Ads & Custom Characters Spotlight */
 .spotlight-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr));
-  gap: 26px;
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+  gap: 24px;
 }
 .card.card-featured {
   border-color: rgba(0, 210, 255, 0.34);
@@ -553,6 +553,11 @@ footer.site-footer a:hover { color: var(--cyan); }
   background: rgba(225, 29, 144, 0.14);
   color: #f472b6;
   border-color: rgba(225, 29, 144, 0.38);
+}
+.card .tag-pill.pill-green {
+  background: rgba(16, 185, 129, 0.14);
+  color: #34d399;
+  border-color: rgba(16, 185, 129, 0.38);
 }
 
 /* Dedicated Contact / Project Inquiry Page */
