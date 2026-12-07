@@ -261,7 +261,7 @@ main, .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
 .stat span { font-size: 13px; color: var(--muted); font-weight: 500; }
 
 /* Section Headings */
-section.block { padding: 48px 0 36px; }
+section.block { padding: 48px 0 36px; scroll-margin-top: 92px; }
 .section-head { margin-bottom: 32px; max-width: 760px; }
 .section-head .tag {
   font-family: 'JetBrains Mono', monospace;
@@ -534,9 +534,158 @@ footer.site-footer a:hover { color: var(--cyan); }
 .doc-card p, .doc-card li { font-size: 15.5px; margin-bottom: 14px; line-height: 1.7; }
 .doc-card ul { padding-left: 24px; margin-bottom: 16px; }
 
+/* Flagship Business Digital Ads & Custom Characters Spotlight */
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr));
+  gap: 26px;
+}
+.card.card-featured {
+  border-color: rgba(0, 210, 255, 0.34);
+  background: linear-gradient(160deg, rgba(16, 24, 42, 0.92), rgba(22, 14, 34, 0.88));
+  box-shadow: 0 22px 60px rgba(0, 136, 255, 0.14), 0 0 32px rgba(225, 29, 144, 0.08);
+}
+.card.card-featured:hover {
+  border-color: rgba(225, 29, 144, 0.55);
+  box-shadow: 0 26px 70px rgba(0, 210, 255, 0.22), 0 0 40px rgba(225, 29, 144, 0.18);
+}
+.card .tag-pill.pill-mag {
+  background: rgba(225, 29, 144, 0.14);
+  color: #f472b6;
+  border-color: rgba(225, 29, 144, 0.38);
+}
+
+/* Dedicated Contact / Project Inquiry Page */
+.inquiry-shell {
+  max-width: 1120px;
+  margin: 44px auto 0;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: 32px;
+  align-items: start;
+}
+.inquiry-sidebar {
+  display: grid;
+  gap: 20px;
+  position: sticky;
+  top: 94px;
+}
+.inquiry-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(16px);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.35);
+}
+.inquiry-panel h1 { font-size: clamp(28px, 3.4vw, 38px); font-weight: 900; margin-bottom: 12px; }
+.inquiry-panel h2 { font-size: 20px; margin-bottom: 10px; color: var(--text); }
+.privacy-shield {
+  background: linear-gradient(135deg, rgba(0, 210, 255, 0.1), rgba(139, 92, 246, 0.12));
+  border: 1px solid rgba(0, 210, 255, 0.32);
+  border-radius: 18px;
+  padding: 20px 22px;
+}
+.privacy-shield strong { display: block; color: var(--cyan); font-family: 'Outfit', sans-serif; font-size: 16px; margin-bottom: 6px; }
+.privacy-shield p { font-size: 14px; color: var(--sub); line-height: 1.6; }
+.expect-list { list-style: none; display: grid; gap: 12px; margin-top: 10px; }
+.expect-list li { display: flex; gap: 10px; font-size: 14.5px; color: var(--sub); }
+.expect-list li span { color: var(--cyan); font-weight: 900; flex-shrink: 0; }
+
+.inquiry-form { display: grid; gap: 22px; }
+.form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field label, .field-group-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--silver);
+  margin-bottom: 7px;
+  letter-spacing: 0.2px;
+}
+.field label .req, .field-group-label .req { color: var(--mag); }
+.field input, .field select, .field textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(8, 10, 16, 0.92);
+  color: var(--text);
+  font: inherit;
+  font-size: 14.5px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.field select option { background: #0e1420; color: #f8fafc; }
+.field textarea { min-height: 132px; resize: vertical; line-height: 1.6; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none;
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 3px rgba(0, 210, 255, 0.16);
+}
+.pill-checks { display: flex; flex-wrap: wrap; gap: 9px; }
+.pill-check {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+.pill-check input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.pill-check span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sub);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: all 0.18s ease;
+  user-select: none;
+}
+.pill-check:hover span { border-color: rgba(0, 210, 255, 0.45); color: #fff; }
+.pill-check input:checked + span {
+  background: linear-gradient(135deg, rgba(0, 136, 255, 0.28), rgba(225, 29, 144, 0.28));
+  border-color: var(--cyan);
+  color: #fff;
+  box-shadow: 0 0 16px rgba(0, 210, 255, 0.24);
+}
+.form-status {
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 22px;
+  border-radius: 12px;
+}
+.form-status.error { color: #fca5a5; background: rgba(239, 68, 68, 0.12); border: 1px solid rgba(239, 68, 68, 0.35); padding: 12px 14px; }
+.inquiry-success {
+  display: none;
+  text-align: center;
+  padding: 24px 12px;
+}
+.inquiry-success .ref-badge {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--cyan);
+  background: rgba(0, 210, 255, 0.12);
+  border: 1px solid rgba(0, 210, 255, 0.35);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin: 14px 0 18px;
+}
+
 @media (max-width: 880px) {
   .hero { grid-template-columns: 1fr; padding-top: 48px; }
   .pulse-box { grid-template-columns: 1fr; padding: 26px; }
+  .inquiry-shell { grid-template-columns: 1fr; }
+  .inquiry-sidebar { position: static; }
+  .form-row-2 { grid-template-columns: 1fr; }
   header.site-header { position: static; }
-  .doc-card { padding: 28px 22px; }
+  .doc-card, .inquiry-panel { padding: 26px 20px; }
 }
