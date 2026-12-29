@@ -693,4 +693,338 @@ footer.site-footer a:hover { color: var(--cyan); }
   .form-row-2 { grid-template-columns: 1fr; }
   header.site-header { position: static; }
   .doc-card, .inquiry-panel { padding: 26px 20px; }
+  .eco-grid { grid-template-columns: 1fr; }
 }
+
+/* 2027 Agency Showreel Player & Chapter Controls */
+.hero-reel-card {
+  border: 1px solid rgba(0, 210, 255, 0.32);
+  border-radius: 24px;
+  overflow: hidden;
+  background: rgba(10, 14, 24, 0.94);
+  box-shadow: 0 28px 80px rgba(0, 136, 255, 0.22), 0 0 40px rgba(225, 29, 144, 0.16);
+}
+.hero-reel-video-wrap {
+  position: relative;
+  background: #050810;
+}
+.hero-reel-video-wrap video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  object-fit: cover;
+}
+.reel-live-pill {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: rgba(8, 12, 22, 0.86);
+  border: 1px solid rgba(0, 210, 255, 0.45);
+  color: var(--cyan);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  z-index: 2;
+}
+.reel-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 8px #10b981;
+}
+.reel-sound-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 3;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(8, 12, 22, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #fff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.reel-sound-btn:hover, .reel-sound-btn.unmuted {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  background: rgba(0, 210, 255, 0.14);
+}
+.showcase-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 34px;
+}
+.showcase-tile {
+  background: var(--bg-card);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  text-align: left;
+  padding: 0;
+  color: inherit;
+  font-family: inherit;
+}
+.showcase-tile:hover, .showcase-tile.active {
+  transform: translateY(-3px);
+  border-color: var(--cyan);
+  box-shadow: 0 12px 30px rgba(0, 210, 255, 0.18);
+}
+.showcase-tile video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  background: #050810;
+}
+.showcase-tile-meta {
+  padding: 12px 14px;
+}
+.showcase-tile-meta span {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--cyan);
+  margin-bottom: 3px;
+}
+.showcase-tile-meta strong {
+  display: block;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14.5px;
+  color: #fff;
+  line-height: 1.25;
+}
+@media (max-width: 920px) {
+  .showcase-strip { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+  .showcase-strip { grid-template-columns: 1fr; }
+}
+
+/* Interactive 3D Model-Viewer Stage & Campaign ROI Explorer */
+.stage-3d-shell {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+  align-items: stretch;
+  background: linear-gradient(145deg, rgba(11, 18, 32, 0.96), rgba(18, 12, 28, 0.94));
+  border: 1px solid rgba(0, 210, 255, 0.34);
+  border-radius: 26px;
+  padding: 28px;
+  box-shadow: 0 24px 70px rgba(0, 136, 255, 0.16), 0 0 40px rgba(225, 29, 144, 0.1);
+}
+.viewer-3d-wrap {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 42%, rgba(0, 210, 255, 0.14) 0%, rgba(7, 11, 19, 0.98) 70%);
+  border: 1px solid rgba(0, 210, 255, 0.28);
+  min-height: 410px;
+}
+.viewer-3d-wrap model-viewer {
+  width: 100%;
+  height: 100%;
+  min-height: 410px;
+  --poster-color: transparent;
+}
+.viewer-3d-hint {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(7, 11, 19, 0.85);
+  border: 1px solid rgba(0, 210, 255, 0.4);
+  color: var(--cyan);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.stage-3d-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+.model-switch-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.model-pill {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--sub);
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.model-pill:hover, .model-pill.active {
+  border-color: var(--cyan);
+  color: #fff;
+  background: linear-gradient(135deg, rgba(0, 136, 255, 0.32), rgba(225, 29, 144, 0.28));
+  box-shadow: 0 0 18px rgba(0, 210, 255, 0.26);
+}
+
+/* Campaign ROI & Speed Explorer */
+.roi-shell {
+  background: var(--bg-card);
+  border: 1px solid rgba(0, 210, 255, 0.26);
+  border-radius: 24px;
+  padding: 28px;
+  margin-bottom: 34px;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.35);
+}
+.roi-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.roi-tab {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--sub);
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.roi-tab:hover, .roi-tab.active {
+  border-color: var(--cyan);
+  background: var(--gradient-neon);
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(0, 136, 255, 0.3);
+}
+.roi-compare {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 20px;
+}
+.roi-col {
+  border-radius: 18px;
+  padding: 22px 24px;
+  border: 1px solid var(--card-border);
+  background: rgba(8, 12, 20, 0.72);
+}
+.roi-col.win {
+  border-color: rgba(16, 185, 129, 0.45);
+  background: linear-gradient(150deg, rgba(8, 26, 24, 0.88), rgba(10, 18, 34, 0.92));
+}
+.roi-col .roi-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  display: block;
+}
+.roi-col h3 { font-size: 24px; margin-bottom: 10px; }
+.roi-col ul { list-style: none; display: grid; gap: 8px; font-size: 14.5px; color: var(--sub); margin-top: 12px; }
+
+@media (max-width: 900px) {
+  .stage-3d-shell, .roi-compare { grid-template-columns: 1fr; }
+}
+.reel-chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--card-border);
+  background: rgba(8, 11, 18, 0.92);
+}
+.chapter-btn {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--sub);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.chapter-btn:hover {
+  border-color: var(--cyan);
+  color: #fff;
+  background: rgba(0, 210, 255, 0.12);
+}
+.chapter-btn.active {
+  background: linear-gradient(135deg, rgba(0, 136, 255, 0.35), rgba(225, 29, 144, 0.32));
+  border-color: var(--cyan);
+  color: #fff;
+  box-shadow: 0 0 14px rgba(0, 210, 255, 0.28);
+}
+
+/* Division Banner & Group Ecosystem Strip */
+.division-callout {
+  background: linear-gradient(135deg, rgba(225, 29, 144, 0.11), rgba(139, 92, 246, 0.12), rgba(16, 21, 29, 0.9));
+  border: 1px solid rgba(225, 29, 144, 0.32);
+  border-radius: 20px;
+  padding: 20px 26px;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.division-callout p { font-size: 14.5px; color: var(--sub); max-width: 720px; }
+.division-callout strong { color: #fff; }
+
+.eco-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.eco-card {
+  background: var(--bg-card);
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.eco-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(0, 210, 255, 0.45);
+}
+.eco-card .eco-role {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+.eco-card h3 { font-size: 21px; font-weight: 800; }
+.eco-card p { font-size: 14.5px; color: var(--sub); flex: 1; }
+.eco-card .eco-link { margin-top: 8px; font-size: 14px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; }
